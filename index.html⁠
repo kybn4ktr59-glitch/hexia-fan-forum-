@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>河夏智娱乐宇宙</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:-apple-system,BlinkMacSystemFont,sans-serif;
+}
+body{
+background:#0f1115;
+color:white;
+display:flex;
+justify-content:center;
+padding:20px;
+}
+.phone{
+width:390px;
+min-height:844px;
+background:#181a20;
+border-radius:40px;
+overflow:hidden;
+position:relative;
+box-shadow:0 0 40px rgba(0,0,0,.5);
+}
+.status{
+padding:14px 20px;
+display:flex;
+justify-content:space-between;
+font-size:13px;
+opacity:.8;
+}
+.header{
+padding:0 20px 20px;
+}
+.header h1{
+font-size:28px;
+}
+.header p{
+opacity:.6;
+margin-top:6px;
+}
+.feed{
+padding:0 16px 100px;
+}
+.card{
+background:#232631;
+border-radius:18px;
+padding:16px;
+margin-bottom:16px;
+}
+.card h2{
+font-size:18px;
+margin-bottom:12px;
+}
+.hot{
+padding:10px 0;
+border-bottom:1px solid rgba(255,255,255,.08);
+}
+.hot:last-child{
+border:none;
+}
+.hot span{
+color:#ff6b6b;
+font-weight:700;
+margin-right:8px;
+}
+.post{
+background:#2a2d38;
+padding:12px;
+border-radius:12px;
+margin-top:10px;
+}
+.reply{
+margin-top:8px;
+padding-left:10px;
+border-left:2px solid rgba(255,255,255,.15);
+font-size:14px;
+opacity:.9;
+}
+.news{
+padding:10px;
+background:#2a2d38;
+border-radius:12px;
+margin-top:10px;
+}
+.profile{
+display:flex;
+gap:12px;
+align-items:center;
+}
+.avatar{
+width:60px;
+height:60px;
+border-radius:50%;
+background:#666;
+}
+.stats{
+display:flex;
+justify-content:space-between;
+margin-top:14px;
+}
+.stat{
+text-align:center;
+flex:1;
+}
+.stat strong{
+display:block;
+font-size:18px;
+}
+.nav{
+position:absolute;
+bottom:0;
+left:0;
+right:0;
+background:#20232d;
+display:flex;
+justify-content:space-around;
+padding:16px 0;
+}
+.nav button{
+background:none;
+border:none;
+color:white;
+font-size:20px;
+}
+</style>
+</head>
+<body>
+<div class="phone">
+<div class="status">
+<span>9:41</span>
+<span>📶 🔋100%</span>
+</div>
+<div class="header">
+<h1>河夏智娱乐宇宙</h1>
+<p>全球娱乐圈实时观察系统</p>
+</div>
+<div class="feed">
+<div class="card">
+<h2>🔥 实时热搜</h2>
+<div class="hot"><span>1</span>#河夏智巴黎时装周</div>
+<div class="hot"><span>2</span>#闻烈廷机场路透</div>
+<div class="hot"><span>3</span>#LUMINA重聚</div>
+<div class="hot"><span>4</span>#河夏智新剧官宣</div>
+<div class="hot"><span>5</span>#金敏珠新专辑预告</div>
+</div>
+<div class="card">
+<h2>💬 华语论坛</h2>
+<div class="post">
+
+【讨论】河夏智今天机场私服太好看了
+
+<div class="reply">
+1楼：姐姐今天状态封神。
+</div>
+<div class="reply">
+2楼回复1楼：求外套链接。
+</div>
+<div class="reply">
+7楼回复2楼：已经扒出来了，售价2.8万。
+</div>
+<div class="reply">
+12楼回复7楼：我退出群聊。
+</div>
+</div>
+</div>
+<div class="card">
+<h2>📰 娱乐八卦</h2>
+<div class="news">
+📸 巴黎活动后台花絮曝光。
+</div>
+<div class="news">
+📸 LUMINA成员聚餐被偶遇。
+</div>
+<div class="news">
+📸 顶流男演员点赞后秒取消。
+</div>
+</div>
+<div class="card">
+<h2>👤 河夏智</h2>
+<div class="profile">
+<div class="avatar"></div>
+<div>
+<h3>河夏智</h3>
+<p>全球断层顶流女明星</p>
+</div>
+</div>
+<div class="stats">
+<div class="stat">
+<strong>1.2亿</strong>
+粉丝
+</div>
+<div class="stat">
+<strong>31</strong>
+代言
+</div>
+<div class="stat">
+<strong>128</strong>
+CP超话
+</div>
+</div>
+</div>
+</div>
+<div class="nav">
+<button>🏠</button>
+<button>🔥</button>
+<button>💬</button>
+<button>💌</button>
+<button>👤</button>
+</div>
+</div>
+</body>
+</html>
