@@ -1,0 +1,6 @@
+{
+  "build": {
+    "builder": "@vercel/static-build"
+  },
+  "outputDirectory": "."
+}
